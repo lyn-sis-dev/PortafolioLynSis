@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyectos de Lyn Sis en C#, SQL Server, Node.js, JavaScript y C++.">
+  <title>Proyectos | Lyn Sis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="ancho barra">
+    <a class="marca" href="index.html">Portafolio Personal</a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html" aria-current="page">Proyectos</a>
+      <a href="certificados.html">Certificados</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="titulo">Proyectos</h1>
+    <article class="dividido proyecto">
+      <div class="panel centrado">
+        <h2>Cuenta Corriente</h2>
+        <p>Sistema de cuenta corriente bancaria en siete etapas: consola, base de datos, API, WCF, portal web, reporte y servicio de Windows.</p>
+        <p class="usa">C#, .NET, SQL Server y Reporting Services</p>
+        <a class="pildora" href="https://github.com/lyn-sis-dev/CuentaCorriente-DotNet" aria-label="Ver el código de Cuenta Corriente">Ver código</a>
+      </div>
+      <img class="entera" src="img/cuenta-corriente-reporte.png" alt="Estado de cuenta con débitos, créditos y saldo" loading="lazy">
+    </article>
+    <article class="dividido proyecto">
+      <div class="panel centrado">
+        <h2>Servidor Web con Express</h2>
+        <p>API REST para crear, buscar, editar y borrar notas. Valida los datos, limita las peticiones y tiene pruebas automáticas.</p>
+        <p class="usa">Node.js, Express, Zod y Helmet</p>
+        <a class="pildora" href="https://github.com/lyn-sis-dev/ServidorWeb-Express" aria-label="Ver el código de Servidor Web con Express">Ver código</a>
+      </div>
+      <img src="img/servidor-express.png" alt="Página del servidor Express con sus notas" loading="lazy">
+    </article>
+    <article class="dividido proyecto">
+      <div class="panel centrado">
+        <h2>Planta de Reciclaje</h2>
+        <p>Simulación 3D que clasifica residuos con un árbol binario de decisión. Proyecto del curso de Matemática Discreta.</p>
+        <p class="usa">JavaScript y Three.js</p>
+        <a class="pildora" href="https://github.com/lyn-sis-dev/ProyectosWeb-JavaScript" aria-label="Ver el código de Planta de Reciclaje">Ver código</a>
+      </div>
+      <img class="izquierda" src="img/planta-reciclaje.jpg" alt="Planta de reciclaje en 3D" loading="lazy">
+    </article>
+    <article class="dividido proyecto">
+      <div class="panel centrado">
+        <h2>Aura Café</h2>
+        <p>Página de una cafetería ficticia con menú, buscador, filtros, carrito y pedido por WhatsApp.</p>
+        <p class="usa">HTML, Tailwind CSS y JavaScript</p>
+        <a class="pildora" href="https://github.com/lyn-sis-dev/ProyectosWeb-JavaScript" aria-label="Ver el código de Aura Café">Ver código</a>
+      </div>
+      <img src="img/aura-cafe.jpg" alt="Menú de Aura Café con tarjetas de bebidas" loading="lazy">
+    </article>
+    <article class="dividido proyecto">
+      <div class="panel centrado">
+        <h2>Cajero Automático</h2>
+        <p>Simulador por consola: consulta, depósitos, retiros y transferencias. Bloquea la cuenta después de tres PIN incorrectos.</p>
+        <p class="usa">C++</p>
+        <a class="pildora" href="https://github.com/lyn-sis-dev/CajeroAutomatico-Cpp" aria-label="Ver el código de Cajero Automático">Ver código</a>
+      </div>
+      <pre class="consola" tabindex="0" aria-label="Ejemplo de uso del cajero">Seleccione una opcion: <b>3</b>
+Monto a retirar (Q): <b>200</b>
+Retiro exitoso. Nuevo saldo: Q1300.00
+
+Seleccione una opcion: <b>4</b>
+Numero de cuenta destino: <b>1003</b>
+Monto a transferir (Q): <b>300</b>
+Transferencia exitosa a la cuenta 1003.
+Nuevo saldo: Q1000.00</pre>
+    </article>
+  </main>
+
+  <footer>
+    <p class="marca">Portafolio Personal</p>
+    <p><a href="mailto:lynsis21@gmail.com">lynsis21@gmail.com</a></p>
+    <p>© 2026 Shayri Lyn Sis Rodríguez</p>
+  </footer>
+</body>
+</html>
